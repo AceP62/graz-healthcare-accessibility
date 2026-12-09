@@ -1,0 +1,41 @@
+# --- Geodaten & CSVs lokal halten (nicht auf GitHub hochladen) ---
+data/raw/*
+data/interim/*
+data/processed/*
+!data/**/.gitkeep
+
+# --- GIS-spezifische Formate & QGIS-Backups ---
+*.shp
+*.shx
+*.dbf
+*.prj
+*.sbn
+*.sbx
+*.cpg
+*.qix
+*.gpkg
+*.gpkg-shm
+*.gpkg-wal
+*.tif
+*.tiff
+*.asc
+*.dem
+*.osm.pbf
+*.qgz~
+*.qgs~
+*.qlr
+
+# --- Python & Jupyter ---
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+env/
+.ipynb_checkpoints/
+
+# --- Betriebssystem & Editoren ---
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
